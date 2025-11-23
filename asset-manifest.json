@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Pizza_menu/static/css/main.ec313818.css",
+    "main.js": "/Pizza_menu/static/js/main.9d88ac0b.js",
+    "index.html": "/Pizza_menu/index.html",
+    "main.ec313818.css.map": "/Pizza_menu/static/css/main.ec313818.css.map",
+    "main.9d88ac0b.js.map": "/Pizza_menu/static/js/main.9d88ac0b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec313818.css",
+    "static/js/main.9d88ac0b.js"
+  ]
+}
